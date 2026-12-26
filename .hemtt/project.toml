@@ -1,0 +1,13 @@
+name = "Bagigi Blue-On-Blue"
+author = "Bagigi Team"
+prefix = "bob"
+mainprefix = "z"
+
+[files]
+include = [
+    "mod.cpp",
+    "README.md",
+    "LICENSE",
+    "bob_logo_large_ca.paa",
+    "meta.cpp",
+]

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="BoB">
+    <Package name="Main">
+        <Key ID="STR_BoB_Main_Author">
+            <English>Bagigi Clan</English>
+            <Italian>Clan Bagigi</Italian>
+            <German>Bagigi Clan</German>
+        </Key>
+        <Key ID="STR_BoB_Main_ModuleCategory_MissionSetup">
+            <English>BoB - Mission Setup</English>
+            <Italian>BoB - Impostazioni Missione</Italian>
+            <German>BoB - Missionseinstellungen</German>
+        </Key>
+        <Key ID="STR_BoB_Main_cannotLeaveSpawnAreaHint">
+            <English>You cannot leave the spawn area before %1</English>
+            <Italian>Non puoi lasciare l'area di spawn prima delle %1</Italian>
+            <German>Du kannst den Spawn-Bereich erst ab %1 verlassen</German>
+        </Key>
+        <Key ID="STR_BoB_Main_missionRecap_ObjectiveScore">
+            <English>%1 Points</English>
+            <Italian>%1 Punti</Italian>
+            <German>%1 Punkte</German>
+        </Key>
+        <Key ID="STR_BoB_Main_missionRecap_Survivors">
+            <English>%1 Survivors</English>
+            <Italian>%1 Sopravvissuti</Italian>
+            <German>%1 Überlebende</German>
+        </Key>
+        <Key ID="STR_BoB_Main_missionRecap_Title">
+            <English>Mission Results</English>
+            <Italian>Risultati della Missione</Italian>
+            <German>Missionsergebnisse</German>
+        </Key>
+        <Key ID="STR_BoB_Main_missionTimeSetup_DiaryEntry_Text">
+            <English>Mission starts at: %1&lt;br/&gt;&lt;br/&gt;Prep phase ends at:&lt;br/&gt;• %2 for BLUFOR&lt;br/&gt;• %3 for OPFOR&lt;br/&gt;• %4 for INDEPENDENT&lt;br/&gt;&lt;br/&gt;Mission ends for everyone at: %5</English>
+            <Italian>La missione inizia alle: %1&lt;br/&gt;&lt;br/&gt;La fase di preparazione termina alle:&lt;br/&gt;• %2 per BLUFOR&lt;br/&gt;• %3 per OPFOR&lt;br/&gt;• %4 per INDIPENDENTI&lt;br/&gt;&lt;br/&gt;La missione termina per tutti alle: %5</Italian>
+            <German>Die Mission beginnt um: %1&lt;br/&gt;&lt;br/&gt;Vorbereitungsphase endet um:&lt;br/&gt;• %2 für BLUFOR&lt;br/&gt;• %3 für OPFOR&lt;br/&gt;• %4 für INDEPENDENT&lt;br/&gt;&lt;br/&gt;Mission endet für alle um: %5</German>
+        </Key>
+        <Key ID="STR_BoB_Main_missionTimeSetup_DiaryEntry_Title">
+            <English>Mission Timings</English>
+            <Italian>Tempi della Missione</Italian>
+            <German>Missionszeiten</German>
+        </Key>
+        <Key ID="STR_BoB_Main_missionTimeSetup_MissionDuration_Description">
+            <English>The total duration of the mission (in minutes), which starts counting down when the prep time starts for everyone.</English>
+            <Italian>La durata totale della missione (in minuti), che inizia a contare quando il tempo di preparazione inizia per tutti.</Italian>
+            <German>Die Gesamtdauer der Mission (in Minuten), die anfängt abzulaufen, sobald die Vorbereitungszeit für alle beginnt.</German>
+        </Key>
+        <Key ID="STR_BoB_Main_missionTimeSetup_MissionDuration_DisplayName">
+            <English>Mission Duration (minutes)</English>
+            <Italian>Durata della missione (minuti)</Italian>
+            <German>Missionsdauer (Minuten)</German>
+        </Key>
+        <Key ID="STR_BoB_Main_missionTimeSetup_Module_Description">
+            <English>Set up how much prep time (in minutes) each faction has and how long the mission takes.</English>
+            <Italian>Imposta i tempi di preparazione (in minuti) per ogni fazione, quando comincia la missione e quando terminerà.</Italian>
+            <German>Legt die Vorbereitungszeiten (in Minuten) aller Fraktionen fest, wann diese beginnen und wann die Mission endet.</German>
+        </Key>
+        <Key ID="STR_BoB_Main_missionTimeSetup_Module_DisplayName">
+            <English>Mission Time Setup</English>
+            <Italian>Tempi della missione</Italian>
+            <German>Missionszeiten</German>
+        </Key>
+        <Key ID="STR_BoB_Main_missionTimeSetup_PrepTime_Description">
+            <English>The preparation time (in minutes) for this faction before they can leave their spawn area.</English>
+            <Italian>Il tempo di preparazione (in minuti) per questa fazione prima che possano lasciare la loro area di spawn.</Italian>
+            <German>Die Vorbereitungszeit (in Minuten) für diese Fraktion bevor sie ihr Spawn-Gebiet verlassen können.</German>
+        </Key>
+        <Key ID="STR_BoB_Main_prepTimeOverHint">
+            <English>Preparation time is over. Go!</English>
+            <Italian>Tempo di preparazione è terminato. Via!</Italian>
+            <German>Vorbereitungszeit ist vorbei. Los!</German>
+        </Key>
+        <Key ID="STR_BoB_Main_sideLeaderSetup_Module_Description">
+            <English>Setup the synced units as the side leader for the mission.</English>
+            <Italian>Imposta le unità sincronizzate come leader di fazione per la missione.</Italian>
+            <German>Legt die synchronisierten Einheiten als Seitenführer für die Mission fest.</German>
+        </Key>
+        <Key ID="STR_BoB_Main_sideLeaderSetup_Module_DisplayName">
+            <English>Side Leader</English>
+            <Italian>Leader di Fazione</Italian>
+            <German>Seitenführer</German>
+        </Key>
+        <Key ID="STR_BoB_Main_spawnAreaSetup_Module_Description">
+            <English>Setup a spawn area, restricting players from leaving it before their prep time is over.</English>
+            <Italian>Imposta un'area di spawn, impedendo ai giocatori di uscire prima che il loro tempo di preparazione sia terminato.</Italian>
+            <German>Definiert einen Spawn-Bereich und verhindert, dass Spieler ihn vor Ablauf ihrer Vorbereitungszeit verlassen können.</German>
+        </Key>
+        <Key ID="STR_BoB_Main_spawnAreaSetup_Module_DisplayName">
+            <English>Spawn Area</English>
+            <Italian>Area di Spawn</Italian>
+            <German>Spawn-Bereich</German>
+        </Key>
+        <Key ID="STR_BoB_Main_spawnAreaSetup_Visibility_DisplayName">
+            <English>Visibility on Map</English>
+            <Italian>Visibilità sulla mappa</Italian>
+            <German>Sichtbarkeit auf der Karte</German>
+        </Key>
+        <Key ID="STR_BoB_Main_spawnAreaSetup_Visibility_Everyone">
+            <English>Everyone</English>
+            <Italian>Tutti</Italian>
+            <German>Alle</German>
+        </Key>
+        <Key ID="STR_BoB_Main_spawnAreaSetup_Visibility_Friendlies">
+            <English>Only Friendlies</English>
+            <Italian>Solo Alleati</Italian>
+            <German>Nur Verbündete</German>
+        </Key>
+    </Package>
+</Project>

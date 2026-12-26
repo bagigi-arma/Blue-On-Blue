@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="BoB">
+    <Package name="Loadouts">
+        <Key ID="STR_BoB_Loadouts_loadoutAssignedNotification">
+            <English>Assigned Loadout "%1"</English>
+            <Italian>Assegnato equipaggiamento "%1"</Italian>
+            <German>Ausrüstung "%1" zugewiesen</German>
+        </Key>
+        <Key ID="STR_BoB_Loadouts_loadoutAssignmentFailedNotification">
+            <English>Failed to assign Loadout</English>
+            <Italian>Impossibile assegnare equipaggiamento</Italian>
+            <German>Ausrüstung konnte nicht zugewiesen werden</German>
+        </Key>
+        <Key ID="STR_BoB_Loadouts_loadoutBaseAction_DisplayName">
+            <English>BoB Loadouts</English>
+            <Italian>Equipaggiamenti BoB</Italian>
+            <German>BoB Ausrüstungen</German>
+        </Key>
+        <Key ID="STR_BoB_Loadouts_loadoutBoxBig_DisplayName">
+            <English>BoB Loadout Box (Big)</English>
+            <Italian>Scatola Equipaggiamenti BoB (Grande)</Italian>
+            <German>BoB Ausrüstungskiste (Groß)</German>
+        </Key>
+        <Key ID="STR_BoB_Loadouts_loadoutBoxSmall_DisplayName">
+            <English>BoB Loadout Box (Small)</English>
+            <Italian>Scatola Equipaggiamenti BoB (Piccola)</Italian>
+            <German>BoB Ausrüstungskiste (Klein)</German>
+        </Key>
+        <Key ID="STR_BoB_Loadouts_squadTypeAssignedNotification">
+            <English>Assigned Squad Type "%1"</English>
+            <Italian>Assegnato tipo di squadra "%1"</Italian>
+            <German>Gruppentyp "%1" zugewiesen</German>
+        </Key>
+        <Key ID="STR_BoB_Loadouts_squadTypeAssignmentFailedNotification">
+            <English>Failed to assign Squad Type</English>
+            <Italian>Impossibile assegnare tipo di squadra</Italian>
+            <German>Gruppentyp konnte nicht zugewiesen werden</German>
+        </Key>
+        <Key ID="STR_BoB_Loadouts_squadTypeSelectorBaseAction_DisplayName">
+            <English>BoB Squad Types</English>
+            <Italian>Tipi di Squadra BoB</Italian>
+            <German>BoB Gruppentypen</German>
+        </Key>
+    </Package>
+</Project>

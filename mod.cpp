@@ -1,0 +1,12 @@
+name = "Bagigi Blue-On-Blue";
+picture = "bob_logo_large_ca.paa";
+logo = "bob_logo_large_ca.paa";
+logoOver = "bob_logo_large_ca.paa";
+actionName = "Github";
+action = "https://github.com/bagigi-arma/blue-on-blue";
+description = "Bagigi's Blue-On-Blue Framework";
+tooltip = "BoB";
+tooltipOwned = "Bagigi Owned";
+overview = "A framework for Arma 3 Milsim-Style TvT events.";
+overviewPicture = "bob_logo_large_ca.paa";
+author = "Bagigi";

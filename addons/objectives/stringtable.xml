@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="BoB">
+    <Package name="Objectives">
+        <Key ID="STR_BoB_Objectives_ModuleCategory">
+            <English>BoB - Objectives</English>
+            <Italian>BoB - Obiettivi Missione</Italian>
+            <German>BoB - Missionsziele</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCapture_Module_Description">
+            <English>The selected Side needs to have moved the synced object/unit into the specified area when the time limit is reached to complete the objective.</English>
+            <Italian>La fazione selezionata deve aver spostato l'oggetto/unità sincronizzata nell'area specificata quando scade il tempo per completare l'obiettivo.</Italian>
+            <German>Die ausgewählte Fraktion muss das synchronisierte Objekt/Einheit in das angegebene Gebiet bewegt haben, wenn die Zeit abläuft, um die Aufgabe zu erfüllen.</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCapture_Module_DisplayName">
+            <English>Capture Unit</English>
+            <Italian>Cattura Unità</Italian>
+            <German>Einheit Festnehmen</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCapture_TaskDescriptionWrapper_ParentTask">
+            <English>%1&lt;br/&gt;&lt;br/&gt;Have the targets specified by the child tasks inside this area when the task times out to gain points for each.&lt;br/&gt;&lt;br/&gt;Points awarded for each: %2&lt;br/&gt;Time at which the task times out: %3</English>
+            <Italian>%1&lt;br/&gt;&lt;br/&gt;Mantieni i bersagli specificati dai sotto-task all'interno di quest'area quando scade il tempo per completare l'obiettivo.&lt;br/&gt;&lt;br/&gt;Punti ottenuti per ciascuno: %2&lt;br/&gt;Ora di scadenza del Task: %3</Italian>
+            <German>%1&lt;br/&gt;&lt;br/&gt;Die in den untergeordneten Aufgaben angegebenen Ziele müssen sich innerhalb dieses Gebiets befinden, wenn die Zeit abläuft, um für jedes Ziel Punkte zu erhalten.&lt;br/&gt;&lt;br/&gt;Vergebene Punkte für jedes Ziel: %2&lt;br/&gt;Uhrzeit des Ablaufs der Aufgabe: %3</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCapture_TaskDescriptionWrapper_TargetTask">
+            <English>%1&lt;br/&gt;&lt;br/&gt;Move the target to the area defined by the parent task and have it there when the time runs out to get points.&lt;br/&gt;&lt;br/&gt;Points awarded for completion: %2&lt;br/&gt;Time at which the task times out: %3</English>
+            <Italian>%1&lt;br/&gt;&lt;br/&gt;Sposta il bersaglio nell'area definita dal task principale e assicurati che sia lì quando scade il tempo per ottenere punti.&lt;br/&gt;&lt;br/&gt;Punti ottenuti per il completamento: %2&lt;br/&gt;Ora di scadenza del Task: %3</Italian>
+            <German>%1&lt;br/&gt;&lt;br/&gt;Bewege das Ziel in das von der übergeordneten Aufgabe definierte Gebiet und stelle sicher, dass es dort ist, wenn die Zeit abläuft, um Punkte zu erhalten.&lt;br/&gt;&lt;br/&gt;Vergebene Punkte für den Erfolg: %2&lt;br/&gt;Uhrzeit des Ablaufs der Aufgabe: %3</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCapture_TaskDescription_Default">
+            <English>Capture the target and extract it to the designated area.</English>
+            <Italian>Catturare l'obiettivo e portarlo nell'area designata.</Italian>
+            <German>Das Ziel festnehmen und in das vorgesehene Gebiet bringen.</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCommon_ObjectiveSide_Description">
+            <English>Side that needs to accomplish the objective.</English>
+            <Italian>Fazione che deve completare l'obiettivo.</Italian>
+            <German>Seite, die das Ziel erreichen muss.</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCommon_ObjectiveSide_DisplayName">
+            <English>For Side</English>
+            <Italian>Per fazione</Italian>
+            <German>Für Seite</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCommon_PointsAwarded_Description">
+            <English>Points awarded for completing the objective.</English>
+            <Italian>Punti assegnati per il completamento dell'obiettivo.</Italian>
+            <German>Punkte für das Erreichen des Ziels.</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCommon_PointsAwarded_DisplayName">
+            <English>Points Awarded</English>
+            <Italian>Punti Assegnati</Italian>
+            <German>Vergebene Punkte</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCommon_TaskDescriptionWrapper">
+            <English>%1&lt;br/&gt;&lt;br/&gt;Points awarded for completion: %2&lt;br/&gt;Time at which the task times out: %3</English>
+            <Italian>%1&lt;br/&gt;&lt;br/&gt;Punti ottenuti per il completamento: %2&lt;br/&gt;Ora di scadenza del Task: %3</Italian>
+            <German>%1&lt;br/&gt;&lt;br/&gt;Vergebene Punkte für den Erfolg: %2&lt;br/&gt;Uhrzeit des Ablaufs der Aufgabe: %3</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCommon_TaskDescription_DisplayName">
+            <English>Task Description</English>
+            <Italian>Descrizione Task</Italian>
+            <German>Task-Beschreibung</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCommon_TaskPosition_Description">
+            <English>Determines whether the Task shows the target's position only initially, follows it or doesn't show it at all.</English>
+            <Italian>Determina se il Task mostra la posizione dell'obiettivo solo inizialmente, la segue o non la mostrata affatto.</Italian>
+            <German>Legt fest, ob die Aufgabe die Position des Ziels nur anfangs anzeigt, ihr folgt oder sie überhaupt nicht anzeigt.</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCommon_TaskPosition_DisplayName">
+            <English>Task Position</English>
+            <Italian>Posizione Task</Italian>
+            <German>Task-position</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCommon_TaskPosition_FollowsTarget">
+            <English>Follows Target</English>
+            <Italian>Segue l'obiettivo</Italian>
+            <German>Folgt dem Ziel</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCommon_TaskPosition_InitialPosition">
+            <English>Target Initial Position</English>
+            <Italian>Posizione Iniziale del bersaglio</Italian>
+            <German>Anfangsposition des Ziels</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCommon_TaskPosition_ModulePosition">
+            <English>Module Position</English>
+            <Italian>Posizione del Modulo</Italian>
+            <German>Position des Moduls</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCommon_TaskPosition_Unknown">
+            <English>Unknown</English>
+            <Italian>Sconosciuta</Italian>
+            <German>Unbekannt</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCommon_TaskTitle_DisplayName">
+            <English>Task Title</English>
+            <Italian>Titolo Task</Italian>
+            <German>Task-Titel</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCommon_Time_Description">
+            <English>How many minutes the relevant side has to accomplish the objective. Starts counting at prep phase start.</English>
+            <Italian>Quanti minuti la fazione rilevante ha per completare l'obiettivo. Inizia a contare all'inizio della fase di preparazione.</Italian>
+            <German>Wie viele Minuten die relevante Seite Zeit hat, das Ziel zu erreichen. Startet mit dem Beginn der Vorbereitungsphase.</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCommon_Time_DisplayName">
+            <English>Time for Objective</English>
+            <Italian>Tempo per l'obiettivo</Italian>
+            <German>Zeit für das Ziel</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveConquest_ControllingSide_Description">
+            <English>Side that already controls the objective and can get the points merely for keeping other sides out of the area.</English>
+            <Italian>Fazione che già controlla l'obiettivo e otterrà i punti anche solo tenendo le altre fazioni fuori dall'area.</Italian>
+            <German>Seite, die bereits das Ziel kontrolliert und die Punkte auch nur dafür erhält, andere Seiten dem Gebiet fernzuhalten.</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveConquest_ControllingSide_DisplayName">
+            <English>Controlling Side</English>
+            <Italian>Fazione in Controllo</Italian>
+            <German>Kontrollierende Seite</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveConquest_Module_Description">
+            <English>A side needs to have more players in the designated area than the other sides to complete the objective.</English>
+            <Italian>Una fazione deve avere più giocatori nell'area designata rispetto alle altre fazioni per completare l'obiettivo.</Italian>
+            <German>Eine Seite muss mehr Spieler im vorgesehenen Gebiet haben als alle anderen Seiten, um das Ziel zu erfüllen.</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveConquest_Module_DisplayName">
+            <English>Conquer Area</English>
+            <Italian>Conquista Area</Italian>
+            <German>Gebiet Erobern</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveConquest_TaskDescriptionWrapper_WithControllingSide">
+            <English>%1&lt;br/&gt;&lt;br/&gt;Side %2 already controls the objective and will win it even if it only keeps other sides out of the area.&lt;br/&gt;&lt;br/&gt;Points awarded for completion: %3&lt;br/&gt;Time at which the task times out: %4</English>
+            <Italian>%1&lt;br/&gt;&lt;br/&gt;La fazione %2 controlla già l'obiettivo e lo vincerà anche solo mantenendo le altre fazioni fuori dall'area.&lt;br/&gt;&lt;br/&gt;Punti ottenuti per il completamento: %3&lt;br/&gt;Ora di scadenza del Task: %4</Italian>
+            <German>%1&lt;br/&gt;&lt;br/&gt;Die Seite %2 kontrolliert bereits das Ziel und wird es gewinnen, auch wenn sie nur andere Seiten dem Gebiet fernhält.&lt;br/&gt;&lt;br/&gt;Vergebene Punkte für den Erfolg: %3&lt;br/&gt;Uhrzeit des Ablaufs der Aufgabe: %4</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveConquest_TaskDescription_Default">
+            <English>Have the most players in the designated area when the specified time is reached to complete the objective.</English>
+            <Italian>Avere il maggior numero di giocatori nell'area designata quando viene raggiunto il tempo specificato per completare l'obiettivo.</Italian>
+            <German>Die meisten Spieler im vorgesehenen Gebiet haben, wenn die angegebene Zeit erreicht ist, um das Ziel zu erfüllen.</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveDestroy_Module_Description">
+            <English>The selected faction needs to destroy/kill the target within the specified time to complete the objective.</English>
+            <Italian>La fazione selezionata deve distruggere/uccidere il bersaglio entro il tempo specificato per completare l'obiettivo.</Italian>
+            <German>Die ausgewählte Seite muss das Ziel innerhalb der angegebenen Zeit zerstören/vernichten, um die Aufgabe zu erfüllen.</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveDestroy_Module_DisplayName">
+            <English>Destroy Target</English>
+            <Italian>Distruggi il bersaglio</Italian>
+            <German>Ziel zerstören</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveDestroy_ObjectiveSideProtect_Description">
+            <English>Side that needs to protect the target.</English>
+            <Italian>Fazione che deve proteggere il bersaglio.</Italian>
+            <German>Seite, die das Ziel schützen muss.</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveDestroy_ObjectiveSideProtect_DisplayName">
+            <English>Protecting Side</English>
+            <Italian>Fazione protettrice</Italian>
+            <German>Schützende Seite</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveDestroy_PointsAwardedProtect_Description">
+            <English>Points awarded to the protecting side for keeping the target safe.</English>
+            <Italian>Punti assegnati alla fazione protettrice per aver mantenuto il bersaglio al sicuro.</Italian>
+            <German>Punkte, die der schützenden Seite für die Sicherstellung des Ziels zugewiesen werden.</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveDestroy_PointsAwardedProtect_DisplayName">
+            <English>Points Awarded (Protecting Side)</English>
+            <Italian>Punti Assegnati (Fazione protettrice)</Italian>
+            <German>Punkte (Schützende Seite)</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveDestroy_TaskDescriptionProtect_Default">
+            <English>Protect the specified target to complete the objective.</English>
+            <Italian>Proteggi il bersaglio specificato per completare l'obiettivo.</Italian>
+            <German>Das angegebene Ziel schützen, um die Aufgabe zu erfüllen.</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveDestroy_TaskDescription_Default">
+            <English>Kill/Destroy the specified target to complete the objective.</English>
+            <Italian>Uccidere/Distruggere il bersaglio specificato per completare l'obiettivo.</Italian>
+            <German>Das angegebene Ziel töten/zerstören, um die Aufgabe zu erfüllen.</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveDestroy_TaskTitleProtect_DisplayName">
+            <English>Protect Target</English>
+            <Italian>Proteggi il bersaglio</Italian>
+            <German>Ziel schützen</German>
+        </Key>
+    </Package>
+</Project>
