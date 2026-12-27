@@ -17,13 +17,12 @@ params ["_unit", ["_loadoutName", ""]];
 
 if (_loadoutName == "") then {
 	_loadoutName = _unit getVariable [QGVAR(assignedLoadout), ""];
-	if (_loadoutName == "") exitWith {};
 };
+if (_loadoutName == "") exitWith {};
 
-// Retrieve loadout from ACE Default Loadouts, specified by the missione Editor
+// Retrieve loadout from ACE Default Loadouts, specified by the mission Editor
 private _loadout = (ace_arsenal_defaultLoadoutsList select (ace_arsenal_defaultLoadoutsList findIf {(_x select 0) == _loadoutName})) select 1;
+if (isNil "_loadout") exitWith {};
 
-if (!isNil "_loadout") then {
-	[_unit, _loadout] call CBA_fnc_setLoadout;
-	_unit setVariable [QGVAR(assignedLoadout), _loadoutName, true];
-};
+[_unit, _loadout] call CBA_fnc_setLoadout;
+_unit setVariable [QGVAR(assignedLoadout), _loadoutName, true];
