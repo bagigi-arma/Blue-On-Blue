@@ -18,9 +18,6 @@ params [
 ];
 TRACE_1("params",_this);
 
-// Ensure _units is always an array
-if !(_units isEqualType []) then {_units = [_units]};
-
 {
 	private _sideLeader = _x;
 
