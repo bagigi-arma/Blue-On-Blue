@@ -6,6 +6,16 @@
             <Italian>BoB - Obiettivi Missione</Italian>
             <German>BoB - Missionsziele</German>
         </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCapture_MarkArea_Description">
+            <English>Determines whether markers are automatically created to show the capture area to everyone.</English>
+            <Italian>Determina se vengono creati marker che mostrano l'area di cattura a tutti.</Italian>
+            <German>Bestimmt, ob Marker für den Erfassungsbereich erstellt werden, um diesen allen anzuzeigen.</German>
+        </Key>
+        <Key ID="STR_BoB_Objectives_objectiveCapture_MarkArea_DisplayName">
+            <English>Mark Capture Area</English>
+            <Italian>Marca Area di Cattura</Italian>
+            <German>Erfassungsbereich Markieren</German>
+        </Key>
         <Key ID="STR_BoB_Objectives_objectiveCapture_Module_Description">
             <English>The selected Side needs to have moved the synced object/unit into the specified area when the time limit is reached to complete the objective.</English>
             <Italian>La fazione selezionata deve aver spostato l'oggetto/unità sincronizzata nell'area specificata quando scade il tempo per completare l'obiettivo.</Italian>

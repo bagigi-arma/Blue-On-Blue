@@ -37,34 +37,36 @@ _taskDescription append [
 	"<font color='#D09B43'>" + ([_objectiveTime / 60] call EFUNC(main,formatRelativeTime)) + "</font>"
 ];
 
-// Create capture area marker
-private _moduleArea = _logic getVariable ["objectArea", nil];
-_moduleArea params ["_a", "_b", "_angle", "_isRectangle"];
 private _areaPos = getPosATL _logic;
 
-private _markerBaseName = format ["taskArea_%1", _moduleNumberStr];
-private _areaMarker = createMarkerLocal [_markerBaseName + "_area", _areaPos];
-_areaMarker setMarkerShapeLocal (["ELLIPSE", "RECTANGLE"] select _isRectangle);
-_areaMarker setMarkerSizeLocal [_a, _b];
-_areaMarker setMarkerDirLocal _angle;
-// Color the marker based on objective side, otherwise use a side-neutral color
-private _markerColor = switch (_objectiveSide) do {
-	case west: {"ColorWEST"};
-	case east: {"ColorEAST"};
-	case independent: {"ColorGUER"};
-	default {"ColorCIV"};
+// Create capture area marker
+if (_logic getVariable ["MarkCaptureArea", true]) then {
+	private _moduleArea = _logic getVariable ["objectArea", nil];
+	_moduleArea params ["_a", "_b", "_angle", "_isRectangle"];
+	private _markerBaseName = format ["taskArea_%1", _moduleNumberStr];
+	private _areaMarker = createMarkerLocal [_markerBaseName + "_area", _areaPos];
+	_areaMarker setMarkerShapeLocal (["ELLIPSE", "RECTANGLE"] select _isRectangle);
+	_areaMarker setMarkerSizeLocal [_a, _b];
+	_areaMarker setMarkerDirLocal _angle;
+	// Color the marker based on objective side, otherwise use a side-neutral color
+	private _markerColor = switch (_objectiveSide) do {
+		case west: {"ColorWEST"};
+		case east: {"ColorEAST"};
+		case independent: {"ColorGUER"};
+		default {"ColorCIV"};
+	};
+	_areaMarker setMarkerColor _markerColor; // not local to efficiently broadcast
+
+	private _areaMarkerIcon = createMarkerLocal [_markerBaseName + "_icon", _areaPos];
+	_areaMarkerIcon setMarkerTypeLocal "mil_end";
+	_areaMarkerIcon setMarkerTextLocal (format ["%1 %2", LLSTRING(objectiveCapture_Module_DisplayName), [_objectiveTime / 60] call EFUNC(main,formatRelativeTime)]);
+	_areaMarkerIcon setMarkerColor _markerColor; // not local to efficiently broadcast
+
+	// Change marker colors to grey once the objective times out
+	[{
+		{ _x setMarkerColor "ColorGrey" } forEach _this;
+	}, [_areaMarker, _areaMarkerIcon], (_objectiveTime - CBA_missionTime)] call CBA_fnc_waitAndExecute;
 };
-_areaMarker setMarkerColor _markerColor; // not local to efficiently broadcast
-
-private _areaMarkerIcon = createMarkerLocal [_markerBaseName + "_icon", _areaPos];
-_areaMarkerIcon setMarkerTypeLocal "mil_end";
-_areaMarkerIcon setMarkerTextLocal (format ["%1 %2", LLSTRING(objectiveCapture_Module_DisplayName), [_objectiveTime / 60] call EFUNC(main,formatRelativeTime)]);
-_areaMarkerIcon setMarkerColor _markerColor; // not local to efficiently broadcast
-
-// Change marker colors to grey once the objective times out
-[{
-	{ _x setMarkerColor "ColorGrey" } forEach _this;
-}, [_areaMarker, _areaMarkerIcon], (_objectiveTime - CBA_missionTime)] call CBA_fnc_waitAndExecute;
 
 // Create parent task defining the capture zone position
 private _baseTaskId = "obj" + _moduleNumberStr;

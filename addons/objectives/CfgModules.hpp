@@ -103,6 +103,13 @@ class CfgVehicles {
 					};
 				};
 			};
+			// Whether markers are created for the capture area
+			class MarkCaptureArea {
+				displayName = CSTRING(objectiveCapture_MarkArea_DisplayName);
+				description = CSTRING(objectiveCapture_MarkArea_Description);
+				typeName = "BOOL";
+				defaultValue = 1;
+			};
 		};
 
 		class ModuleDescription: ModuleDescription {
