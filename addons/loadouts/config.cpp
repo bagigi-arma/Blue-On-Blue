@@ -6,7 +6,7 @@ class CfgPatches {
 		author = ECSTRING(Main,Author);
 		requiredVersion = REQUIRED_VERSION;
 		requiredAddons[] = {};
-		units[] = {};
+		units[] = {QGVAR(loadoutBoxBig), QGVAR(loadoutBoxSmall)};
 		weapons[] = {};
 	};
 };
