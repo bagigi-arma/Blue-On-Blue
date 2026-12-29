@@ -16,6 +16,11 @@
             <Italian>Non puoi lasciare l'area di spawn prima delle %1</Italian>
             <German>Du kannst den Spawn-Bereich erst ab %1 verlassen</German>
         </Key>
+        <Key ID="STR_BoB_Main_missionRecap_EndMissionCountdown">
+            <English>Closes in %1:%2</English>
+            <Italian>Chiude in %1:%2</Italian>
+            <German>Schließt in %1:%2</German>
+        </Key>
         <Key ID="STR_BoB_Main_missionRecap_ObjectiveScore">
             <English>%1 Points</English>
             <Italian>%1 Punti</Italian>

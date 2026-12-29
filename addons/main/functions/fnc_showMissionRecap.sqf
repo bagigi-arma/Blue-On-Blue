@@ -81,6 +81,27 @@ player enableSimulation false;
 		{ _survivorsControl lbAdd _x; } forEach _survivorNames;
 	} forEach _columns;
 
+	// Set up PFH to keep updating the countdown until endMission is called
+	private _recapEndTime = CBA_missionTime + _duration;
+	[{
+		params ["_args", "_pfhId"];
+		_args params ["_display", "_endTime"];
+
+		if (isNull _display) exitWith {
+			_pfhId call CBA_fnc_removePerFrameHandler;
+		};
+
+		private _remaining = 0 max (ceil (_endTime - CBA_missionTime));
+		private _minutes = floor (_remaining / 60);
+		private _seconds = _remaining % 60;
+
+		(_display displayCtrl 44001) ctrlSetText format [
+			LLSTRING(missionRecap_EndMissionCountdown),
+			[_minutes, 2] call CBA_fnc_formatNumber,
+			[_seconds, 2] call CBA_fnc_formatNumber
+		];
+	}, 0.05, [_display, _recapEndTime]] call CBA_fnc_addPerFrameHandler;
+
 	[{
 		params ["_display"];
 		if (!isNull _display) then {

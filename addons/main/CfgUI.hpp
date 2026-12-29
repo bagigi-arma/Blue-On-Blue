@@ -24,7 +24,6 @@ class GVAR(missionRecapRscListBox): RscListBox {
 class GVAR(missionRecap) {
 	idd = MISSION_RECAP_DISPLAY_ID;
 	movingEnable = 0;
-	enableSimulation = 0;
 
 	class ControlsBackground {
 		class Background: GVAR(missionRecapRscText) {
@@ -42,11 +41,21 @@ class GVAR(missionRecap) {
 			idc = 44000;
 			text = CSTRING(missionRecap_Title);
 			style = 2;
-			sizeEx = 0.05;
+			sizeEx = 0.1;
 			x = "0.08 * safezoneW + safezoneX";
 			y = "0.045 * safezoneH + safezoneY";
 			w = "0.84 * safezoneW";
 			h = "0.07 * safezoneH";
+		};
+
+		class Countdown: GVAR(missionRecapRscText) {
+			idc = 44001;
+			style = 0;
+			sizeEx = 0.03;
+			x = "0.055 * safezoneW + safezoneX";
+			y = "0.045 * safezoneH + safezoneY";
+			w = "0.22 * safezoneW";
+			h = "0.06 * safezoneH";
 		};
 
 		class WestHeader: GVAR(missionRecapRscText) {
