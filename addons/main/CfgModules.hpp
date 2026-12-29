@@ -64,15 +64,19 @@ class CfgVehicles {
 			class Visibility {
 				displayName = CSTRING(spawnAreaSetup_Visibility_DisplayName);
 				typeName = "NUMBER";
-				defaultValue = 0;
+				defaultValue = 1;
 				class Values {
+					class Nobody {
+						name = CSTRING(spawnAreaSetup_Visibility_Nobody);
+						value = 0;
+					};
 					class Friendlies {
 						name = CSTRING(spawnAreaSetup_Visibility_Friendlies);
-						value = 0;
+						value = 1;
 					};
 					class Everyone {
 						name = CSTRING(spawnAreaSetup_Visibility_Everyone);
-						value = 1;
+						value = 2;
 					};
 				};
 			};

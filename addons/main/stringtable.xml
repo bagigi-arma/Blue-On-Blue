@@ -106,5 +106,10 @@
             <Italian>Solo Alleati</Italian>
             <German>Nur Verbündete</German>
         </Key>
+        <Key ID="STR_BoB_Main_spawnAreaSetup_Visibility_Nobody">
+            <English>Nobody (up to editor)</English>
+            <Italian>Nessuno (a discrezione dell'editor)</Italian>
+            <German>Niemand (nach Ermessen des Editors)</German>
+        </Key>
     </Package>
 </Project>

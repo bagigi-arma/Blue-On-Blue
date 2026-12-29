@@ -21,7 +21,6 @@ TRACE_1("params",_this);
 private _moduleArea = _logic getVariable ["objectArea", nil];
 if (isNil "_moduleArea") exitWith {false};
 
-// Create spawn area marker
 _moduleArea params ["_a", "_b", "_angle", "_isRectangle"];
 private _spawnAreaPos = getPosATL _logic;
 private _nearestPlayer = nearestObject [_spawnAreaPos, "CAManBase"];
@@ -33,8 +32,13 @@ waitUntil { !isNil QGVAR(prepPhaseEndTimes) };
 private _prepTimeEndSeconds = GVAR(prepPhaseEndTimes) get (str _spawnAreaSide);
 private _prepTimeEndFormatted = [_prepTimeEndSeconds / 60] call FUNC(formatRelativeTime);
 
-// Only if the spawn area module is set up to be visible to everyone
-if (isDedicated || {(_spawnAreaSide == side group player) || {_logic getVariable ["Visibility", 0] == 1}}) then {
+// Create spawn area markers, only if the module is of the same faction or set up to be visible to everyone
+private _visibility = _logic getVariable ["Visibility", 1];
+if (
+	(_visibility == 2) || 
+	{isDedicated && {_visibility > 0}} || 
+	{(_visibility == 1) && {_spawnAreaSide == side group player}}
+) then {
 	private _markerName = format ["spawnArea_%1", ((str _logic) splitString ":") select 1];
 	private _markerColor = switch (_spawnAreaSide) do {
 		case west: {"ColorWEST"};
