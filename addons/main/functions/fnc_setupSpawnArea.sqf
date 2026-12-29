@@ -26,6 +26,7 @@ _moduleArea params ["_a", "_b", "_angle", "_isRectangle"];
 private _spawnAreaPos = getPosATL _logic;
 private _nearestPlayer = nearestObject [_spawnAreaPos, "CAManBase"];
 private _spawnAreaSide = if (!isNull _nearestPlayer) then { side group _nearestPlayer } else { sideUnknown };
+if !(_spawnAreaSide in [west, east, independent]) exitWith {false};
 
 // Wait until prep phase end times have been defined globally
 waitUntil { !isNil QGVAR(prepPhaseEndTimes) };
