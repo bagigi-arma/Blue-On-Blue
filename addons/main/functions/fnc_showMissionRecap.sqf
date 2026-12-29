@@ -1,4 +1,5 @@
 #include "..\script_component.hpp"
+#include "\a3\ui_f\hpp\defineDIKCodes.inc"
 /*
  * Builds the mission recap on the local client from the published faction scores
  * and the client's current allPlayers snapshot.
@@ -31,6 +32,11 @@ player enableSimulation false;
 
 	private _display = findDisplay MISSION_RECAP_DISPLAY_ID;
 	if (isNull _display) exitWith {};
+
+	// Intercept ESC key to prevent closing the dialog prematurely
+	_display displayAddEventHandler ["KeyDown", {
+		_this select 1 == DIK_ESCAPE
+	}];
 
 	private _columns = [
 		["WEST", 44210, 44211, 44212, 44213, 44214, localize "$STR_WEST"],
