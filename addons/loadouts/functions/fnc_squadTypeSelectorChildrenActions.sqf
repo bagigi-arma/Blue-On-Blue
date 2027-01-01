@@ -59,10 +59,11 @@ private _isAdmin = (call BIS_fnc_admin != 0); // Can assign squad types regardle
 				[_leader, _loadoutName] call FUNC(setLoadout);
 				[_leader, _skills] call FUNC(setSkills);
 				// Notify both interactee and all target squad members that the squad type was assigned
-				[QEGVAR(main,notificationEvent), [format [LLSTRING(squadTypeAssignedNotification), _squadTypeName], true]] call CBA_fnc_localEvent;
-				if (group _player != _targetGroup) then {
-					[QEGVAR(main,notificationEvent), [format [LLSTRING(squadTypeAssignedNotification), _squadTypeName], true], _targetGroup] call CBA_fnc_targetEvent;
+				private _targetGroupUnits = units _targetGroup;
+				if !(_player in _targetGroupUnits) then {
+					[QEGVAR(main,notificationEvent), [format [LLSTRING(squadTypeAssignedNotification), _squadTypeName], true]] call CBA_fnc_localEvent;
 				};
+				[QEGVAR(main,notificationEvent), [format [LLSTRING(squadTypeAssignedNotification), _squadTypeName], true], _targetGroupUnits] call CBA_fnc_targetEvent;
 			} else {
 				// Notify interactee that the squad type could not be assigned
 				[QEGVAR(main,notificationEvent), [format [LLSTRING(squadTypeAssignmentFailedNotification), _squadTypeName], true]] call CBA_fnc_localEvent;
